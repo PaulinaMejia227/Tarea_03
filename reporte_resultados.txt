@@ -1,0 +1,25 @@
+﻿=== Punto nominal (equilibrio) ===
+v*     = 80.000000  m/s
+gamma* = -1.570796 rad  (-90.000 deg)
+u*     = 2.990000
+
+Chequeo f(x*,u*) (debe ser ~ [0,0]):
+[ 0.00000000e+00 -7.50861569e-18] 
+
+=== Jacobiano A (numÚrico) ===
+[[-3.2000000e-01  0.0000000e+00]
+ [ 9.3857696e-20 -1.2262500e-01]] 
+
+=== Jacobiano A (analÝtico) ===
+[[-3.20000000e-01 -6.00689255e-16]
+ [ 9.38576961e-20 -1.22625000e-01]] 
+
+Diferencia (num - analÝtico):
+[[ 1.68433878e-10  6.00689255e-16]
+ [-1.08258496e-28  1.01083864e-11]] 
+
+=== Autovalores de A ===
+-0.12262499998989163
+-0.31999999983156613
+
+Conclusi¾n: ESTABLE (atractor local)
